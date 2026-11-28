@@ -884,11 +884,11 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
-  "name": "Challenger de Villa Mar\u00eda",
-  "city": "Villa Mar\u00eda",
-  "country": "Argentina",
+  "name": "Costa do Sau\u00edpe Open",
+  "city": "Sauipe",
+  "country": "Brazil",
   "tour": "ATP-CH",
-  "tier": "Challenger 50",
+  "tier": "Challenger 125",
   "surface": "Clay",
   "draw": 32,
   "start": "2026-11-02",
@@ -897,11 +897,11 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
-  "name": "Costa do Sau\u00edpe Open",
-  "city": "Sauipe",
-  "country": "Brazil",
+  "name": "Ignasi Forcano",
+  "city": "2026 Challenger de Villa Mar\u00eda",
+  "country": "Argentina",
   "tour": "ATP-CH",
-  "tier": "Challenger 125",
+  "tier": "Challenger 50",
   "surface": "Clay",
   "draw": 32,
   "start": "2026-11-02",
@@ -1274,8 +1274,8 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
-  "name": "Federico Zeballos",
-  "city": "Marcelo Zormann",
+  "name": "Facundo Bagnis",
+  "city": "Mariano Kestelboim",
   "country": "Australia",
   "tour": "ATP-CH",
   "tier": "Challenger 75",
@@ -1287,8 +1287,8 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
-  "name": "Jeevan Nedunchezhiyan",
-  "city": "Alberto Barroso Campos",
+  "name": "Ignasi Forcano",
+  "city": "Luis David Mart\u00ednez",
   "country": "El Salvador",
   "tour": "ATP-CH",
   "tier": "Challenger 50",
