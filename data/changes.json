@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28 23:39Z",
+ "checked": "2026-11-29 15:31Z",
  "sources": {
   "wta": "ok - 34 tournaments",
   "atp": "ok - 16 tournaments",
@@ -7,39 +7,7 @@
  },
  "changes": {
   "moved": [],
-  "added": [
-   {
-    "name": "Ignasi Forcano",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "now": "2026-11-23..2026-11-29"
-   },
-   {
-    "name": "Facundo Bagnis",
-    "tour": "ATP-CH",
-    "tier": "Challenger 75",
-    "now": "2026-11-23..2026-11-29"
-   }
-  ],
-  "removed": [
-   {
-    "name": "Jeevan Nedunchezhiyan",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "was": "2026-11-23..2026-11-29"
-   },
-   {
-    "name": "Challenger de Villa Mar\u00eda",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "was": "2026-11-02..2026-11-08"
-   },
-   {
-    "name": "Federico Zeballos",
-    "tour": "ATP-CH",
-    "tier": "Challenger 75",
-    "was": "2026-11-23..2026-11-29"
-   }
-  ]
+  "added": [],
+  "removed": []
  }
 }
