@@ -1378,19 +1378,6 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
-  "name": "Challenger Temuco",
-  "city": "Temuco",
-  "country": "Chile",
-  "tour": "ATP-CH",
-  "tier": "Challenger 75",
-  "surface": "Hard",
-  "draw": 32,
-  "start": "2026-11-30",
-  "end": "2026-12-06",
-  "precision": "week",
-  "src": "wikipedia:2026 ATP Challenger Tour"
- },
- {
   "name": "Crete Challenger V",
   "city": "Hersonissos",
   "country": "Greece",
@@ -1410,6 +1397,19 @@
   "tour": "ATP-CH",
   "tier": "Challenger 50",
   "surface": "Hard (i)",
+  "draw": 32,
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "precision": "week",
+  "src": "wikipedia:2026 ATP Challenger Tour"
+ },
+ {
+  "name": "S Kozlov",
+  "city": "2026 Challenger Temuco",
+  "country": "Chile",
+  "tour": "ATP-CH",
+  "tier": "Challenger 75",
+  "surface": "Hard",
   "draw": 32,
   "start": "2026-11-30",
   "end": "2026-12-06",

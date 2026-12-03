@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02 15:05Z",
+ "checked": "2026-12-03 07:15Z",
  "sources": {
   "wta": "ok - 34 tournaments",
   "atp": "ok - 16 tournaments",
@@ -9,17 +9,17 @@
   "moved": [],
   "added": [
    {
-    "name": "H Naw",
+    "name": "S Kozlov",
     "tour": "ATP-CH",
-    "tier": "Challenger 50",
+    "tier": "Challenger 75",
     "now": "2026-11-30..2026-12-06"
    }
   ],
   "removed": [
    {
-    "name": "Empire Trnava Open",
+    "name": "Challenger Temuco",
     "tour": "ATP-CH",
-    "tier": "Challenger 50",
+    "tier": "Challenger 75",
     "was": "2026-11-30..2026-12-06"
    }
   ]
