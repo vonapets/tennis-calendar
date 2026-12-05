@@ -1391,6 +1391,19 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
+  "name": "Ignacio Carou",
+  "city": "Paulo Andr\u00e9 Saraiva dos Santos",
+  "country": "Moldova",
+  "tour": "ATP-CH",
+  "tier": "Challenger 50",
+  "surface": "Hard (i)",
+  "draw": 32,
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "precision": "week",
+  "src": "wikipedia:2026 ATP Challenger Tour"
+ },
+ {
   "name": "Jeevan Nedunchezhiyan",
   "city": "Aziz Ouakaa",
   "country": "Slovakia",
@@ -1404,21 +1417,8 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
-  "name": "M Soto",
-  "city": "2026 Satul German Open",
-  "country": "Moldova",
-  "tour": "ATP-CH",
-  "tier": "Challenger 50",
-  "surface": "Hard (i)",
-  "draw": 32,
-  "start": "2026-11-30",
-  "end": "2026-12-06",
-  "precision": "week",
-  "src": "wikipedia:2026 ATP Challenger Tour"
- },
- {
-  "name": "S Kozlov",
-  "city": "2026 Challenger Temuco",
+  "name": "Miguel \u00c1ngel Reyes-Varela",
+  "city": "Adhithya Ganesan",
   "country": "Chile",
   "tour": "ATP-CH",
   "tier": "Challenger 75",
@@ -1430,8 +1430,8 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
-  "name": "Soma Bay Open II",
-  "city": "Soma Bay",
+  "name": "S Fomin",
+  "city": "2026 Soma Bay Open II",
   "country": "Egypt",
   "tour": "ATP-CH",
   "tier": "Challenger 50",
@@ -1573,7 +1573,7 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
-  "name": "Blumenau Challenger",
+  "name": "Blumenau Open",
   "city": "Blumenau",
   "country": "Brazil",
   "tour": "ATP-CH",
