@@ -56,7 +56,7 @@
   "polymarket_live": {
     "open_events": 0,
     "open_moneyline_volume": 0,
-    "pulled": "2026-12-04"
+    "pulled": "2026-12-05"
   },
   "sub_tour_per_match": {
     "note": "Kalshi notional per match, which is the fair way to compare tiers - total volume just tracks how many tournaments there are.",
@@ -171,7 +171,7 @@
       "median": 35173259
     },
     "atp_challenger": {
-      "total": 2867108492,
+      "total": 2880606487,
       "tournaments": 83,
       "median": 37064739
     },
@@ -181,7 +181,7 @@
       "median": 28468171
     },
     "itf": {
-      "total": 3140865049,
+      "total": 3175720919,
       "tournaments": 184,
       "median": 13319761
     }
