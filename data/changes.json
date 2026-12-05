@@ -1,35 +1,15 @@
 {
- "checked": "2026-12-05 00:55Z",
+ "checked": "2026-12-05 15:36Z",
  "sources": {
   "wta": "ok - 34 tournaments",
   "atp": "ok - 16 tournaments",
   "challenger": "ok - 75 tournaments"
  },
  "changes": {
-  "moved": [
-   {
-    "name": "Miguel \u00c1ngel Reyes-Varela",
-    "tour": "ATP-CH",
-    "tier": "Challenger 75",
-    "was": "2026-10-26..2026-11-01",
-    "now": "2026-11-30..2026-12-06"
-   }
-  ],
+  "moved": [],
   "added": [
    {
-    "name": "Blumenau Open",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "now": "2026-12-14..2026-12-20"
-   },
-   {
-    "name": "S Fomin",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "now": "2026-11-30..2026-12-06"
-   },
-   {
-    "name": "Ignacio Carou",
+    "name": "Pavlos Tsitsipas",
     "tour": "ATP-CH",
     "tier": "Challenger 50",
     "now": "2026-11-30..2026-12-06"
@@ -37,27 +17,9 @@
   ],
   "removed": [
    {
-    "name": "M Soto",
+    "name": "S Fomin",
     "tour": "ATP-CH",
     "tier": "Challenger 50",
-    "was": "2026-11-30..2026-12-06"
-   },
-   {
-    "name": "Blumenau Challenger",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "was": "2026-12-14..2026-12-20"
-   },
-   {
-    "name": "Soma Bay Open II",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "was": "2026-11-30..2026-12-06"
-   },
-   {
-    "name": "S Kozlov",
-    "tour": "ATP-CH",
-    "tier": "Challenger 75",
     "was": "2026-11-30..2026-12-06"
    }
   ]
