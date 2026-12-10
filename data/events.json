@@ -1469,8 +1469,8 @@
   "src": "api.wtatennis.com"
  },
  {
-  "name": "Corcovado Tennis Open",
-  "city": "Rio de Janeiro",
+  "name": "F Peliwo",
+  "city": "2026 Corcovado Tennis Open",
   "country": "Brazil",
   "tour": "ATP-CH",
   "tier": "Challenger 50",
@@ -1482,12 +1482,25 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
-  "name": "Empire Trnava Open II",
-  "city": "Trnava",
+  "name": "J Barranco Cosano",
+  "city": "2026 Empire Trnava Open II",
   "country": "Slovakia",
   "tour": "ATP-CH",
   "tier": "Challenger 50",
   "surface": "Hard (i)",
+  "draw": 32,
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "precision": "week",
+  "src": "wikipedia:2026 ATP Challenger Tour"
+ },
+ {
+  "name": "J Monday",
+  "city": "2026 La Paz Open",
+  "country": "Bolivia",
+  "tour": "ATP-CH",
+  "tier": "Challenger 50",
+  "surface": "Clay",
   "draw": 32,
   "start": "2026-12-07",
   "end": "2026-12-13",
@@ -1508,21 +1521,8 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
-  "name": "La Paz Open",
-  "city": "La Paz",
-  "country": "Bolivia",
-  "tour": "ATP-CH",
-  "tier": "Challenger 50",
-  "surface": "Clay",
-  "draw": 32,
-  "start": "2026-12-07",
-  "end": "2026-12-13",
-  "precision": "week",
-  "src": "wikipedia:2026 ATP Challenger Tour"
- },
- {
-  "name": "Monastir Open III",
-  "city": "Monastir",
+  "name": "LE Ambrogi",
+  "city": "2026 Monastir Open III",
   "country": "Tunisia",
   "tour": "ATP-CH",
   "tier": "Challenger 50",
@@ -1534,8 +1534,8 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
-  "name": "Nonthaburi Challenger III",
-  "city": "Nonthaburi",
+  "name": "R Carball\u00e9s Baena",
+  "city": "2026 Nonthaburi Challenger III",
   "country": "Thailand",
   "tour": "ATP-CH",
   "tier": "Challenger 50",
