@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11 23:27Z",
+ "checked": "2026-12-12 09:30Z",
  "sources": {
   "wta": "ok - 34 tournaments",
   "atp": "ok - 16 tournaments",
@@ -7,69 +7,7 @@
  },
  "changes": {
   "moved": [],
-  "added": [
-   {
-    "name": "Alberto Barroso Campos",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "now": "2026-12-07..2026-12-13"
-   },
-   {
-    "name": "Carl Emil Overbeck",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "now": "2026-12-07..2026-12-13"
-   },
-   {
-    "name": "Jeffrey Hsu",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "now": "2026-12-07..2026-12-13"
-   },
-   {
-    "name": "Santiago de la Fuente",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "now": "2026-12-07..2026-12-13"
-   },
-   {
-    "name": "Federico Zeballos",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "now": "2026-12-07..2026-12-13"
-   }
-  ],
-  "removed": [
-   {
-    "name": "R Carball\u00e9s Baena",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "was": "2026-12-07..2026-12-13"
-   },
-   {
-    "name": "J Monday",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "was": "2026-12-07..2026-12-13"
-   },
-   {
-    "name": "LE Ambrogi",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "was": "2026-12-07..2026-12-13"
-   },
-   {
-    "name": "F Peliwo",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "was": "2026-12-07..2026-12-13"
-   },
-   {
-    "name": "J Barranco Cosano",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "was": "2026-12-07..2026-12-13"
-   }
-  ]
+  "added": [],
+  "removed": []
  }
 }
