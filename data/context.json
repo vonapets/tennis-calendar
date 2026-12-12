@@ -22,7 +22,7 @@
     "tour_level": 26398526,
     "atp_challenger": 37064739,
     "wta_125": 26460853,
-    "itf": 13305908,
+    "itf": 13238504,
     "na_challenger": 83857304,
     "non_na_challenger": 35243243
   },
@@ -166,24 +166,24 @@
   },
   "kalshi_detail": {
     "tour_level": {
-      "total": 2002184006,
+      "total": 1930359404,
       "tournaments": 36,
       "median": 26398526
     },
     "atp_challenger": {
-      "total": 2601301163,
+      "total": 2556728966,
       "tournaments": 77,
       "median": 37064739
     },
     "wta_125": {
-      "total": 468014785,
+      "total": 458163375,
       "tournaments": 20,
       "median": 26460853
     },
     "itf": {
-      "total": 2916238979,
+      "total": 2879341408,
       "tournaments": 169,
-      "median": 13305908
+      "median": 13238504
     }
   }
 }
