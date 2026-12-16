@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16 02:18Z",
+ "checked": "2026-12-16 08:30Z",
  "sources": {
   "wta": "ok - 34 tournaments",
   "atp": "ok - 16 tournaments",
@@ -7,21 +7,7 @@
  },
  "changes": {
   "moved": [],
-  "added": [
-   {
-    "name": "Bangkok Open IV",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "now": "2026-12-14..2026-12-20"
-   }
-  ],
-  "removed": [
-   {
-    "name": "Nonthaburi Challenger IV",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "was": "2026-12-14..2026-12-20"
-   }
-  ]
+  "added": [],
+  "removed": []
  }
 }
