@@ -1573,6 +1573,19 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
+  "name": "Bangkok Open IV",
+  "city": "Nonthaburi",
+  "country": "Thailand",
+  "tour": "ATP-CH",
+  "tier": "Challenger 50",
+  "surface": "Hard",
+  "draw": 32,
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "precision": "week",
+  "src": "wikipedia:2026 ATP Challenger Tour"
+ },
+ {
   "name": "Blumenau Open",
   "city": "Blumenau",
   "country": "Brazil",
@@ -1592,19 +1605,6 @@
   "tour": "ATP-CH",
   "tier": "Challenger 50",
   "surface": "Clay",
-  "draw": 32,
-  "start": "2026-12-14",
-  "end": "2026-12-20",
-  "precision": "week",
-  "src": "wikipedia:2026 ATP Challenger Tour"
- },
- {
-  "name": "Nonthaburi Challenger IV",
-  "city": "Nonthaburi",
-  "country": "Thailand",
-  "tour": "ATP-CH",
-  "tier": "Challenger 50",
-  "surface": "Hard",
   "draw": 32,
   "start": "2026-12-14",
   "end": "2026-12-20",
