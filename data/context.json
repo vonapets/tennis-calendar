@@ -166,12 +166,12 @@
   },
   "kalshi_detail": {
     "tour_level": {
-      "total": 1726631219,
+      "total": 1726626521,
       "tournaments": 34,
       "median": 26398526
     },
     "atp_challenger": {
-      "total": 2360607195,
+      "total": 2353491930,
       "tournaments": 77,
       "median": 31204474
     },
@@ -181,7 +181,7 @@
       "median": 22289115
     },
     "itf": {
-      "total": 2635572182,
+      "total": 2625272160,
       "tournaments": 168,
       "median": 12408107
     }

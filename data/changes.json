@@ -1,27 +1,13 @@
 {
- "checked": "2026-12-17 13:00Z",
+ "checked": "2026-12-17 22:01Z",
  "sources": {
-  "wta": "FAILED - kept 34 rows from the previous snapshot",
+  "wta": "ok - 34 tournaments",
   "atp": "ok - 16 tournaments",
   "challenger": "ok - 75 tournaments"
  },
  "changes": {
   "moved": [],
-  "added": [
-   {
-    "name": "La Paz Open II",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "now": "2026-12-14..2026-12-20"
-   }
-  ],
-  "removed": [
-   {
-    "name": "G Debru",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "was": "2026-12-14..2026-12-20"
-   }
-  ]
+  "added": [],
+  "removed": []
  }
 }
