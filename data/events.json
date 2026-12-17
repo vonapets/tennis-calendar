@@ -1586,12 +1586,12 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
-  "name": "G Debru",
-  "city": "2026 La Paz Open II",
-  "country": "Bolivia",
+  "name": "LE Ambrogi",
+  "city": "2026 Nonthaburi Challenger IV",
+  "country": "Thailand",
   "tour": "ATP-CH",
   "tier": "Challenger 50",
-  "surface": "Clay",
+  "surface": "Hard",
   "draw": 32,
   "start": "2026-12-14",
   "end": "2026-12-20",
@@ -1599,12 +1599,12 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
-  "name": "LE Ambrogi",
-  "city": "2026 Nonthaburi Challenger IV",
-  "country": "Thailand",
+  "name": "La Paz Open II",
+  "city": "La Paz",
+  "country": "Bolivia",
   "tour": "ATP-CH",
   "tier": "Challenger 50",
-  "surface": "Hard",
+  "surface": "Clay",
   "draw": 32,
   "start": "2026-12-14",
   "end": "2026-12-20",

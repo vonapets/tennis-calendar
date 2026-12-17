@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-17 00:01Z",
+ "checked": "2026-12-17 13:00Z",
  "sources": {
-  "wta": "ok - 34 tournaments",
+  "wta": "FAILED - kept 34 rows from the previous snapshot",
   "atp": "ok - 16 tournaments",
   "challenger": "ok - 75 tournaments"
  },
@@ -9,7 +9,7 @@
   "moved": [],
   "added": [
    {
-    "name": "LE Ambrogi",
+    "name": "La Paz Open II",
     "tour": "ATP-CH",
     "tier": "Challenger 50",
     "now": "2026-12-14..2026-12-20"
@@ -17,7 +17,7 @@
   ],
   "removed": [
    {
-    "name": "Bangkok Open IV",
+    "name": "G Debru",
     "tour": "ATP-CH",
     "tier": "Challenger 50",
     "was": "2026-12-14..2026-12-20"
