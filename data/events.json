@@ -1560,12 +1560,12 @@
   "src": "wikipedia:2026 ATP Tour"
  },
  {
-  "name": "A-Rete Park Challenger",
-  "city": "Guanzate",
-  "country": "Italy",
+  "name": "Bangkok Open IV",
+  "city": "Nonthaburi",
+  "country": "Thailand",
   "tour": "ATP-CH",
   "tier": "Challenger 50",
-  "surface": "Hard (i)",
+  "surface": "Hard",
   "draw": 32,
   "start": "2026-12-14",
   "end": "2026-12-20",
@@ -1586,12 +1586,12 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
-  "name": "LE Ambrogi",
-  "city": "2026 Nonthaburi Challenger IV",
-  "country": "Thailand",
+  "name": "Joaqu\u00edn Aguilar Cardozo",
+  "city": "2026 A-Rete Park Challenger",
+  "country": "Italy",
   "tour": "ATP-CH",
   "tier": "Challenger 50",
-  "surface": "Hard",
+  "surface": "Hard (i)",
   "draw": 32,
   "start": "2026-12-14",
   "end": "2026-12-20",
@@ -1599,8 +1599,8 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
-  "name": "La Paz Open II",
-  "city": "La Paz",
+  "name": "Kai Wehnelt",
+  "city": "Scott Duncan (tennis)",
   "country": "Bolivia",
   "tour": "ATP-CH",
   "tier": "Challenger 50",

@@ -1,13 +1,53 @@
 {
- "checked": "2026-12-18 12:43Z",
+ "checked": "2026-12-18 21:56Z",
  "sources": {
   "wta": "ok - 34 tournaments",
   "atp": "ok - 16 tournaments",
   "challenger": "ok - 75 tournaments"
  },
  "changes": {
-  "moved": [],
-  "added": [],
-  "removed": []
+  "moved": [
+   {
+    "name": "Kai Wehnelt",
+    "tour": "ATP-CH",
+    "tier": "Challenger 50",
+    "was": "2026-10-05..2026-10-11",
+    "now": "2026-12-14..2026-12-20"
+   }
+  ],
+  "added": [
+   {
+    "name": "Bangkok Open IV",
+    "tour": "ATP-CH",
+    "tier": "Challenger 50",
+    "now": "2026-12-14..2026-12-20"
+   },
+   {
+    "name": "Joaqu\u00edn Aguilar Cardozo",
+    "tour": "ATP-CH",
+    "tier": "Challenger 50",
+    "now": "2026-12-14..2026-12-20"
+   }
+  ],
+  "removed": [
+   {
+    "name": "LE Ambrogi",
+    "tour": "ATP-CH",
+    "tier": "Challenger 50",
+    "was": "2026-12-14..2026-12-20"
+   },
+   {
+    "name": "A-Rete Park Challenger",
+    "tour": "ATP-CH",
+    "tier": "Challenger 50",
+    "was": "2026-12-14..2026-12-20"
+   },
+   {
+    "name": "La Paz Open II",
+    "tour": "ATP-CH",
+    "tier": "Challenger 50",
+    "was": "2026-12-14..2026-12-20"
+   }
+  ]
  }
 }
