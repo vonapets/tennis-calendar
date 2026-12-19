@@ -1560,19 +1560,6 @@
   "src": "wikipedia:2026 ATP Tour"
  },
  {
-  "name": "Bangkok Open IV",
-  "city": "Nonthaburi",
-  "country": "Thailand",
-  "tour": "ATP-CH",
-  "tier": "Challenger 50",
-  "surface": "Hard",
-  "draw": 32,
-  "start": "2026-12-14",
-  "end": "2026-12-20",
-  "precision": "week",
-  "src": "wikipedia:2026 ATP Challenger Tour"
- },
- {
   "name": "Blumenau Open",
   "city": "Blumenau",
   "country": "Brazil",
@@ -1586,8 +1573,21 @@
   "src": "wikipedia:2026 ATP Challenger Tour"
  },
  {
+  "name": "Brandon P\u00e9rez",
+  "city": "2026 Nonthaburi Challenger IV",
+  "country": "Thailand",
+  "tour": "ATP-CH",
+  "tier": "Challenger 50",
+  "surface": "Hard",
+  "draw": 32,
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "precision": "week",
+  "src": "wikipedia:2026 ATP Challenger Tour"
+ },
+ {
   "name": "Joaqu\u00edn Aguilar Cardozo",
-  "city": "2026 A-Rete Park Challenger",
+  "city": "Thiago Cigarr\u00e1n",
   "country": "Italy",
   "tour": "ATP-CH",
   "tier": "Challenger 50",
