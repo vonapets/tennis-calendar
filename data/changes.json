@@ -1,28 +1,13 @@
 {
- "checked": "2026-12-19 21:14Z",
+ "checked": "2026-12-20 12:12Z",
  "sources": {
   "wta": "ok - 34 tournaments",
   "atp": "ok - 16 tournaments",
   "challenger": "ok - 75 tournaments"
  },
  "changes": {
-  "moved": [
-   {
-    "name": "Kai Wehnelt",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "was": "2026-12-14..2026-12-20",
-    "now": "2026-10-05..2026-10-11"
-   }
-  ],
-  "added": [
-   {
-    "name": "Younes Lalami",
-    "tour": "ATP-CH",
-    "tier": "Challenger 50",
-    "now": "2026-12-14..2026-12-20"
-   }
-  ],
+  "moved": [],
+  "added": [],
   "removed": []
  }
 }
