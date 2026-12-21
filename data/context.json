@@ -19,10 +19,10 @@
     "250_WTA": 9544818
   },
   "kalshi_medians": {
-    "tour_level": 20732204,
-    "atp_challenger": 26180479,
-    "wta_125": 12093084,
-    "itf": 12163552,
+    "tour_level": 23676773,
+    "atp_challenger": 26398374,
+    "wta_125": 21510569,
+    "itf": 13205179,
     "na_challenger": 83857304,
     "non_na_challenger": 35243243
   },
@@ -56,7 +56,7 @@
   "polymarket_live": {
     "open_events": 0,
     "open_moneyline_volume": 0,
-    "pulled": "2026-12-20"
+    "pulled": "2026-12-21"
   },
   "sub_tour_per_match": {
     "note": "Kalshi notional per match, which is the fair way to compare tiers - total volume just tracks how many tournaments there are.",
@@ -166,24 +166,24 @@
   },
   "kalshi_detail": {
     "tour_level": {
-      "total": 1449772638,
-      "tournaments": 33,
-      "median": 20732204
+      "total": 1332499821,
+      "tournaments": 31,
+      "median": 23676773
     },
     "atp_challenger": {
-      "total": 2067107977,
-      "tournaments": 72,
-      "median": 26180479
+      "total": 1975403847,
+      "tournaments": 66,
+      "median": 26398374
     },
     "wta_125": {
-      "total": 299634290,
-      "tournaments": 18,
-      "median": 12093084
+      "total": 297617551,
+      "tournaments": 15,
+      "median": 21510569
     },
     "itf": {
-      "total": 2294089470,
-      "tournaments": 151,
-      "median": 12163552
+      "total": 2198331072,
+      "tournaments": 136,
+      "median": 13205179
     }
   }
 }
