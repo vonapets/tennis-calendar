@@ -1553,7 +1553,7 @@
   "tour": "ATP",
   "tier": "Next Gen",
   "surface": "Hard (i)",
-  "draw": null,
+  "draw": 8,
   "start": "2026-12-09",
   "end": "2026-12-15",
   "precision": "week",
