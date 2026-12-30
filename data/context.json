@@ -19,10 +19,10 @@
     "250_WTA": 9544818
   },
   "kalshi_medians": {
-    "tour_level": 8365076,
-    "atp_challenger": 49056948,
-    "wta_125": 21510569,
-    "itf": 13238504,
+    "tour_level": 14594280,
+    "atp_challenger": 38569018,
+    "wta_125": 23441991,
+    "itf": 15462097,
     "na_challenger": 83857304,
     "non_na_challenger": 35243243
   },
@@ -166,24 +166,24 @@
   },
   "kalshi_detail": {
     "tour_level": {
-      "total": 83201915,
-      "tournaments": 8,
-      "median": 8365076
+      "total": 57771096,
+      "tournaments": 5,
+      "median": 14594280
     },
     "atp_challenger": {
-      "total": 981260954,
-      "tournaments": 24,
-      "median": 49056948
+      "total": 794824994,
+      "tournaments": 19,
+      "median": 38569018
     },
     "wta_125": {
-      "total": 99949639,
-      "tournaments": 5,
-      "median": 21510569
+      "total": 91567090,
+      "tournaments": 4,
+      "median": 23441991
     },
     "itf": {
-      "total": 980475053,
-      "tournaments": 71,
-      "median": 13238504
+      "total": 857464803,
+      "tournaments": 53,
+      "median": 15462097
     }
   }
 }
